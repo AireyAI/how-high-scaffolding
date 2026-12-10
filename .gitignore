@@ -1,3 +1,11 @@
 node_modules/
 temporary screenshots/
 shot-*.mjs
+
+# secrets + local deps (added 2026-04-21)
+.env
+.env.*
+!.env.example
+node_modules/
+.DS_Store
+temporary screenshots/
